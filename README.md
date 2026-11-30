@@ -38,7 +38,7 @@ Before starting, you need to download the bot files to your computer:
 3. Select **Download ZIP** and extract the files to a folder on your computer.
 
 ### Phase 2: Creating Your Discord Bot
-1. Go to the Discord Developer Portal (https://discord.com/developers/applications).
+1. Go to the [Discord Developer Portal](https://discord.com/developers/applications).
 2. Click "New Application" and give it a name.
 3. On the left sidebar, click "Bot".
 4. Under "Privileged Gateway Intents", enable "Server Members Intent" and "Message Content Intent".
@@ -55,7 +55,7 @@ Before starting, you need to download the bot files to your computer:
 4. If multiple IP addresses appear, use **QuickDig UI** (https://quick-dig-ui.vercel.app) to confirm which one is correct. Enter the IP with a Query Port and check that the server name and player list match your server. Try `29900` first. It's a common default, but not every server uses it, and several servers can share one IP with different Query Ports. If the server name doesn't match or nothing comes back, try `29901`, `29902`, `29903`, and so on. If you still can't find it, ask the server owner or dm Discord: `x.6i.`.
 
 **Finding the API Name:**
-1. Go to PRSPY (https://prspy.realitymod.org).
+1. Go to [PRSPY](https://prspy.realitymod.org).
 2. Open the "PR:BF2 Servers" tab and find your server (use the Search button if needed). Its exact name is shown at the top of the panel once opened, e.g. `[ENG] Alliance EU | alliance-community.com`.
 3. Copy this name exactly as displayed. This is your `apiName`.
 
