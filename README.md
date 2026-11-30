@@ -1,7 +1,7 @@
 # ![Project Reality Server Status Bot](banner.png)
 
 ## About
-A fully automated, live-updating Discord bot designed for Project Reality communities. It fetches real-time server data and maintains a continuous dashboard in a specific Discord channel. It tracks server status, maps, and specific player lists (Admins/Friends) with high precision by combining direct network pings with official PRSPY data.
+A Discord bot for Project Reality communities. It keeps a live dashboard in one channel showing server status and the current map, and tracks which of your admins and friends are online. It gets its data from the server itself and from PRSPY.
 
 ## How It Works
 The bot uses two data sources:
