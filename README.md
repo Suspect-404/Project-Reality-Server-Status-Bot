@@ -4,7 +4,7 @@
 A fully automated, live-updating Discord bot designed for Project Reality communities. It fetches real-time server data and maintains a continuous dashboard in a specific Discord channel. It tracks server status, maps, and specific player lists (Admins/Friends) with high precision by combining direct network pings with official PRSPY data.
 
 ## How It Works
-To ensure maximum accuracy and stability, this bot utilizes a dual-query system:
+The bot uses two data sources:
 1. **Direct Server Query (GameDig):** Pings your PR server directly via the GameSpy4 protocol. This retrieves the live match data shown on the dashboard: current map, next map, mode, layer, factions, and total player count.
 2. **PRSPY / Realitymod Server API:** Used to cross-reference your tracked **Admins** and **Friends** lists, matching their team assignment and Active/AFK status in the server.
 
