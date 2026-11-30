@@ -52,7 +52,7 @@ Before starting, you need to download the bot files to your computer:
 1. Join your target server in-game.
 2. Open Windows Task Manager -> go to the "Performance" tab -> click "Open Resource Monitor".
 3. Navigate to the "Network" tab and look for the PRBF2.exe process under Network Activity to see active IP connections.
-4. If multiple IP addresses appear, use **QuickDig UI** (https://quick-dig-ui.vercel.app) to confirm which one is correct. Enter the IP with Query Port `29900` and check that the server name and player list match your server.
+4. If multiple IP addresses appear, use **QuickDig UI** (https://quick-dig-ui.vercel.app) to confirm which one is correct. Enter the IP with a Query Port and check that the server name and player list match your server. Try `29900` first. It's a common default, but not every server uses it, and several servers can share one IP with different Query Ports. If the server name doesn't match or nothing comes back, try `29901`, `29902`, `29903`, and so on. If you still can't find it, ask the server owner or dm Discord: `x.6i.`.
 
 **Finding the API Name:**
 1. Go to PRSPY (https://prspy.realitymod.org).
